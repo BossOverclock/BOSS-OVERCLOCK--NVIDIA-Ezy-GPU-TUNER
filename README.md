@@ -1,4 +1,4 @@
-# # Welcome to the BossOverclock- BOSS: Ezy GPU Tuner for everyone and anyone Team Green of course ;)
+# # Welcome to the BossOverclock- OVERCLOCK TOOL - NVIDIA Ezy-GPU-TUNER for everyone and anyone Team Green of course ;)
 
 > **"The Stability wins the game. is the Motto."**
 
